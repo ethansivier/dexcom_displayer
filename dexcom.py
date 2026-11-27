@@ -8,7 +8,7 @@ with open("login.json", "r") as file:
     data = json.load(file)
     
 dexcom = Dexcom(username=data["username"], password=data["password"], region="ous") 
-TRANSPARENT = "gray1"    
+TRANSPARENT = "gray1"
 
 class Image(tkinter.Label):
     def __init__(self, image, size, position, master):
